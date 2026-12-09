@@ -1,0 +1,26 @@
+{
+  "orange": {
+    "h_min": 5,
+    "h_max": 35,
+    "s_min": 50,
+    "s_max": 255,
+    "v_min": 120,
+    "v_max": 255
+  },
+  "tennis": {
+    "h_min": 25,
+    "h_max": 45,
+    "s_min": 70,
+    "s_max": 255,
+    "v_min": 90,
+    "v_max": 255
+  },
+  "objectc": {
+    "h_min": 78,
+    "h_max": 98,
+    "s_min": 70,
+    "s_max": 255,
+    "v_min": 70,
+    "v_max": 255
+  }
+}

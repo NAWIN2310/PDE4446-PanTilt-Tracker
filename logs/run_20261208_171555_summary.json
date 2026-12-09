@@ -1,0 +1,20 @@
+{
+  "target": "football",
+  "rig": "serial",
+  "source": "0",
+  "frames": 1256,
+  "duration_s": 55.75,
+  "fps_mean": 25.0,
+  "fps_min_p5": 14.3,
+  "detection_rate": 0.036,
+  "predicted_rate": 0.177,
+  "centring_err_px_rms": 433.9,
+  "centring_err_px_median": 364.9,
+  "centring_err_px_p95": 617.9,
+  "centring_err_pct_halfframe_rms": 76.8,
+  "cmds_sent": 1623,
+  "ok_rate": 1.0,
+  "ack_timeouts": 0,
+  "serial_errors": 0,
+  "ack_rtt_ms": 4.5
+}

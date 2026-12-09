@@ -1,0 +1,22 @@
+{
+  "kp": 5.0,
+  "ki": 0.1,
+  "kd": 0.0,
+  "ff_gain": 0.2,
+  "deadband": 0.03,
+  "max_rate": 1.0,
+  "pan_map": 0.2781,
+  "tilt_map": 0.26,
+  "pan_sign": -1,
+  "tilt_sign": -1,
+  "lead_s": 0.0,
+  "cam_delay_s": 0.101,
+  "servo_tau": 0.109,
+  "servo_speed": 2.0,
+  "kf_accel": 1500.0,
+  "kf_meas": 8.0,
+  "max_coast_s": 0.4,
+  "lost_action": "hold",
+  "lost_home_s": 3.0,
+  "home_rate": 0.4
+}
