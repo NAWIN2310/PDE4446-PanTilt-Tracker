@@ -1,0 +1,20 @@
+{
+  "target": "pingpong",
+  "rig": "serial",
+  "source": "0",
+  "frames": 3652,
+  "duration_s": 123.37,
+  "fps_mean": 30.0,
+  "fps_min_p5": 29.9,
+  "detection_rate": 0.53,
+  "predicted_rate": 0.202,
+  "centring_err_px_rms": 122.1,
+  "centring_err_px_median": 71.5,
+  "centring_err_px_p95": 215.1,
+  "centring_err_pct_halfframe_rms": 24.8,
+  "cmds_sent": 3686,
+  "ok_rate": 1.0,
+  "ack_timeouts": 0,
+  "serial_errors": 0,
+  "ack_rtt_ms": 4.5
+}
