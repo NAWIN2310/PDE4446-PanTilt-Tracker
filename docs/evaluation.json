@@ -1,0 +1,48 @@
+{
+  "video": "rec_20261209_181140.mp4",
+  "fps": 30.05,
+  "segments": {
+    "pingpong": {
+      "frames": 3005,
+      "duration_s": 100.0,
+      "detection_rate": 0.964,
+      "bridged_by_kalman_rate": 0.071,
+      "missed_frames_bridged_pct": 94.7,
+      "centring_err_px_median": 137.2,
+      "centring_err_px_rms": 177.2,
+      "centring_err_px_p95": 307.3,
+      "centring_err_pct_halfframe_rms": 35.7,
+      "jitter_raw_px": 96.6,
+      "jitter_kalman_px": 48.05,
+      "jitter_reduction_pct": 50.3
+    },
+    "football": {
+      "frames": 2554,
+      "duration_s": 85.0,
+      "detection_rate": 0.686,
+      "bridged_by_kalman_rate": 0.26,
+      "missed_frames_bridged_pct": 75.9,
+      "centring_err_px_median": 137.6,
+      "centring_err_px_rms": 183.5,
+      "centring_err_px_p95": 330.9,
+      "centring_err_pct_halfframe_rms": 38.0,
+      "jitter_raw_px": 84.41,
+      "jitter_kalman_px": 59.08,
+      "jitter_reduction_pct": 30.0
+    },
+    "objectc": {
+      "frames": 1447,
+      "duration_s": 48.1,
+      "detection_rate": 0.903,
+      "bridged_by_kalman_rate": 0.082,
+      "missed_frames_bridged_pct": 81.9,
+      "centring_err_px_median": 166.2,
+      "centring_err_px_rms": 205.1,
+      "centring_err_px_p95": 339.2,
+      "centring_err_pct_halfframe_rms": 40.6,
+      "jitter_raw_px": 4.75,
+      "jitter_kalman_px": 4.37,
+      "jitter_reduction_pct": 8.2
+    }
+  }
+}
