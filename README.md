@@ -1,5 +1,8 @@
 # PDE4446 Sensing and Control: Pan-Tilt Object Tracker
 
+LINK FOR THE EXPLANATION VIDEO IN YOUTUBE
+LINK ; https://youtu.be/RXGVZz0tDpw?si=pQcsMSa9MJ1mlzzg
+
 A Python vision system that detects an object in the camera image and steers a pan-tilt rig so that the object stays centred while it is moved by hand. It runs on the laptop and talks to the unmodified **PanTiltSerial** firmware over USB serial. All sensing comes from the rig's camera.
 
 | Object | What it is | Detection method |
